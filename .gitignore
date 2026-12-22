@@ -1,0 +1,8 @@
+.DS_Store
+__pycache__/
+.venv/
+fruits_part1/
+yolo_data*/
+runs/
+yolo26m-seg.pt
+preds*.json
